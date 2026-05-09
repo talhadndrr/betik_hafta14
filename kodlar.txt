@@ -1,0 +1,62 @@
+a=['talha','yusuf','eren','enes']
+for (let i=0; i<a.length; i++){                                      #HÜSEYİN TALHA DÜNDAR TARAFINDAN YAZILDI.
+console.log(a[i]);
+alert(i);
+}
+
+
+
+
+
+
+
+
+
+var x = prompt("ismi girin:");
+
+if (x === "talha") {
+    for (var i = 0; i < x.length; i++) {
+        alert(x[i]);
+    }
+    alert(x); 
+} 
+else if (x === "yusuf") {                                                          #NORMAL YAZIM
+    var y = ""; 
+    function betik() {
+        for (var i = 0; i < x.length; i++) {
+            y = y + x[i]; 
+            alert(y); 
+        }
+    }
+    betik();
+}
+else {
+    alert('hatali isim girildi');
+}
+
+
+
+
+
+var x = prompt("ismi girin:");
+
+if (x === "talha") {
+    for (var i = 0; i < x.length; i++) {
+        alert(x[i]);
+    }
+    alert(x); 
+}                                                                        #TERSTEN YUSUF YAZIMI
+else if (x === "yusuf") {
+    var z = ""; 
+    function betikTers() {
+        for (var i = x.length - 1; i >= 0; i--) {
+            z = z + x[i]; 
+            alert(z); 
+        }
+    }
+    betikTers();
+}
+else {
+    alert('hatali isim girildi');
+}
+
